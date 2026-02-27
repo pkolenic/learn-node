@@ -1,0 +1,17 @@
+{
+  "name": "learn-node",
+  "version": "1.0.0",
+  "description": "Node.js crash course code",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon --env-file=.env server.js",
+    "start2": "nodemon --env-file=.env server2.js"
+  },
+  "author": "Patrick Kolenic",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
